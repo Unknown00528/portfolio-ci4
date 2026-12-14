@@ -6,7 +6,11 @@
         <a href="<?= site_url('members') ?>" class="back-link"><i class="fa-solid fa-arrow-left me-2"></i>Back to Members</a>
         <div class="row align-items-center g-4 mt-3">
             <div class="col-md-auto">
-                <div class="profile-avatar"><?= esc($member['initials']) ?></div>
+                <img
+                    src="<?= base_url($member['image']) ?>"
+                    alt="<?= esc($member['name']) ?>"
+                    class="profile-avatar profile-photo"
+                >
             </div>
             <div class="col"><span class="eyebrow">MEMBER PROFILE</span>
                 <h1 class="display-5 fw-bold mt-2"><?= esc($member['name']) ?></h1>
