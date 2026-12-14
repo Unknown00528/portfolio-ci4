@@ -18,7 +18,7 @@ class Portfolio extends BaseController
                 'location' => 'Bucayao, Calapan City, Oriental Mindoro',
                 'email' => 'jvcaraig28@gmail.com',
                 'phone' => '+63 9952257299',
-                'facebook' => 'https://web.facebook.com/johnvenson.caraig.9/',
+               git 'facebook' => 'https://web.facebook.com/johnvenson.caraig.9/',
                 'github' => 'https://github.com/Unknown00528',
                 'bio' => 'A motivated Information Systems student interested in web development, interface design, and building useful digital solutions.',
                 'education' => [
