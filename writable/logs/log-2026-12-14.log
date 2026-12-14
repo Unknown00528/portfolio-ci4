@@ -24,3 +24,138 @@ in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
  8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
  9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
 10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:09:51 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:09:52 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:10:10 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:11:36 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:11:37 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:11:37 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:17:00 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:17:20 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:24:34 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio\index.php on line 41.
+ 1 APPPATH\Views\portfolio\index.php(41): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php', 41)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\app\\Views\\portfolio\\index.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio/index', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(102): view('portfolio/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\HUAWEI\\Documents\\portfolio-ci4\\public\\index.php')
