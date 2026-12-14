@@ -33,8 +33,8 @@ class Portfolio extends BaseController
                     ['name' => 'Inventory Management System', 'type' => 'CRUD System', 'description' => 'A sample application for recording products, stock-in, stock-out, and inventory levels.'],
                 ],
                 'certificates' => [
-                    ['name' => 'Introduction to Web Development', 'issuer' => 'Sample Learning Provider', 'date' => 'March 2025', 'file' => ''],
-                    ['name' => 'Basic Computer Systems and Networking', 'issuer' => 'Sample Training Organization', 'date' => 'August 2025', 'file' => ''],
+                    ['name' => 'CSS', 'issuer' => 'Sample Training Organization', 'date' => 'September 2025', 'file' => ''],
+                    ['name' => 'Java Programming', 'issuer' => 'Sample Training Organization', 'date' => 'May 2026', 'file' => ''],
                 ],
                 'achievements' => ['Completed sample academic web development projects', 'Participated in classroom technology activities'],
             ],
