@@ -69,7 +69,7 @@ class Portfolio extends BaseController
             ],
             3 => [
                 'id' => 3,
-                'name' => 'Christian Paolo Dela Cruz',
+                'name' => 'Daived Lance Garcia',
                 'initials' => 'CD',
                 'role' => 'Database Administrator',
                 'course' => 'BS Information Systems',
