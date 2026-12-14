@@ -37,7 +37,11 @@
             <?php foreach ($members as $member): ?>
                 <div class="col-md-6 col-lg-4">
                     <div class="member-card h-100">
-                        <div class="member-avatar"><?= esc($member['initials']) ?></div>
+                        <img
+                            src="<?= base_url($member['image']) ?>"
+                            alt="<?= esc($member['name']) ?>"
+                            class="member-avatar member-photo"
+                        >
                         <h4 class="fw-bold mt-3 mb-1"><?= esc($member['name']) ?></h4>
                         <div class="text-primary fw-semibold mb-2"><?= esc($member['role']) ?></div>
                         <p class="text-secondary small"><?= esc($member['course']) ?> · <?= esc($member['school']) ?></p>
