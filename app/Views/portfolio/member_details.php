@@ -42,12 +42,21 @@
                 </div>
                 <div class="content-card mb-4">
                     <h3 class="h4 fw-bold section-title">Projects</h3>
-                    <div class="row g-3"><?php foreach ($member['projects'] as $project): ?><div class="col-md-6">
-                                <div class="project-card h-100"><span class="project-icon"><i class="fa-solid fa-code"></i></span><span class="small text-primary fw-semibold"><?= esc($project['type']) ?></span>
-                                    <h5 class="fw-bold mt-2"><?= esc($project['name']) ?></h5>
-                                    <p class="small text-secondary mb-0"><?= esc($project['description']) ?></p>
+                    <div class="row g-3">
+                        <?php $projects = $member['projects'] ?? []; ?>
+                        <?php if ($projects === []): ?>
+                            <p class="text-secondary mb-0">No projects listed yet.</p>
+                        <?php else: ?>
+                            <?php foreach ($projects as $project): ?>
+                                <div class="col-md-6">
+                                    <div class="project-card h-100"><span class="project-icon"><i class="fa-solid fa-code"></i></span><span class="small text-primary fw-semibold"><?= esc($project['type']) ?></span>
+                                        <h5 class="fw-bold mt-2"><?= esc($project['name']) ?></h5>
+                                        <p class="small text-secondary mb-0"><?= esc($project['description']) ?></p>
+                                    </div>
                                 </div>
-                            </div><?php endforeach; ?></div>
+                            <?php endforeach; ?>
+                        <?php endif; ?>
+                    </div>
                 </div>
                 <div class="content-card mb-4">
                     <h3 class="h4 fw-bold section-title">Certificates &amp; Trainings</h3>
