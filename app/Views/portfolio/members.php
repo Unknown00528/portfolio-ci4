@@ -12,7 +12,11 @@
             <?php foreach (($members ?? []) as $member): ?>
                 <div class="col-md-6 col-lg-4">
                     <div class="member-card h-100">
-                        <div class="member-avatar"><?= esc($member['initials']) ?></div>
+                         <img
+                            src="<?= base_url($member['image']) ?>"
+                            alt="<?= esc($member['name']) ?>"
+                            class="member-avatar member-photo"
+                        >
                         <h4 class="fw-bold mt-3"><?= esc($member['name']) ?></h4>
                         <p class="text-primary fw-semibold"><?= esc($member['role']) ?></p>
                         <p class="text-secondary small"><?= esc($member['location']) ?></p><a href="<?= site_url('member/' . $member['id']) ?>" class="btn btn-primary rounded-pill w-100">View Full Details</a>
